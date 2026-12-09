@@ -1,6 +1,6 @@
 {
   "user": "kaivalya-cyber",
-  "fetchedAt": "2026-12-08T21:10:52.606Z",
+  "fetchedAt": "2026-12-09T23:54:58.174Z",
   "calendar": {
     "days": [
       {
@@ -795,8 +795,8 @@
       },
       {
         "date": "2026-12-08",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2025-12-10",
@@ -1057,6 +1057,11 @@
         "date": "2026-12-02",
         "level": 0,
         "count": 0
+      },
+      {
+        "date": "2026-12-09",
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2025-12-11",
@@ -1839,8 +1844,8 @@
         "count": 0
       }
     ],
-    "total": 958,
-    "activeDays": 134,
+    "total": 960,
+    "activeDays": 136,
     "bestDay": {
       "date": "2026-06-22",
       "count": 67
@@ -1852,11 +1857,18 @@
       "repo": "tensorflow/tensorflow",
       "label": "TensorFlow",
       "url": "https://github.com/tensorflow/tensorflow",
-      "total": 60,
+      "total": 61,
       "open": 0,
       "merged": 28,
-      "closedUnmerged": 32,
+      "closedUnmerged": 33,
       "recent": [
+        {
+          "title": "Support `initial` and `where` in `tf.experimental.numpy.max`/`min`",
+          "url": "https://github.com/tensorflow/tensorflow/pull/131147",
+          "number": 131147,
+          "state": "closed",
+          "date": "2026-12-09"
+        },
         {
           "title": "Add `keepdims` to `tf.experimental.numpy.average`",
           "url": "https://github.com/tensorflow/tensorflow/pull/130452",
@@ -1882,13 +1894,6 @@
           "title": "Add `keepdims` to `tf.experimental.numpy.argmax`/`argmin`",
           "url": "https://github.com/tensorflow/tensorflow/pull/130351",
           "number": 130351,
-          "state": "closed",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "Support `shape` in `tf.experimental.numpy.*_like` constructors",
-          "url": "https://github.com/tensorflow/tensorflow/pull/130350",
-          "number": 130350,
           "state": "closed",
           "date": "2026-11-14"
         }
