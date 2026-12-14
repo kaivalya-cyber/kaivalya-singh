@@ -47,12 +47,28 @@ export const metadata: Metadata = {
     siteName: "Kaivalya Singh",
     type: "website",
     locale: "en_US",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Kaivalya Singh — RL · Quantum · CV",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Kaivalya Singh — RL · Quantum · CV",
     description:
       "Learning systems that survive contact with physics — variational quantum decoders, drone swarms, and control-stability research.",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Kaivalya Singh — RL · Quantum · CV",
+      },
+    ],
   },
   robots: { index: true, follow: true },
 };

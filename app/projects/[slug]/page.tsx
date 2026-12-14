@@ -25,11 +25,27 @@ export async function generateMetadata({ params }: ProjectPageProps) {
       description: project.summary,
       url: `/projects/${project.slug}`,
       siteName: "Kaivalya Singh",
+      images: [
+        {
+          url: "/og.png",
+          width: 1200,
+          height: 630,
+          alt: `Kaivalya Singh — ${project.title}`,
+        },
+      ],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: shareTitle,
       description: project.summary,
+      images: [
+        {
+          url: "/og.png",
+          width: 1200,
+          height: 630,
+          alt: `Kaivalya Singh — ${project.title}`,
+        },
+      ],
     },
   };
 }
