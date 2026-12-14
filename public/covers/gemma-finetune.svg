@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Violet poster: mosaic of candidate patches with one selected and a near-chance signal bar">
+  <rect width="600" height="600" fill="#14120D"/>
+  <text x="628" y="252" text-anchor="end" font-family="ui-monospace, monospace" font-size="300" font-weight="bold" fill="none" stroke="#A48FD8" stroke-opacity="0.22" stroke-width="2">07</text>
+  <!-- patch mosaic: attempts per issue -->
+  <g transform="rotate(-4 230 400)">
+    <rect x="56"  y="300" width="72" height="72" fill="#A48FD8" fill-opacity="0.14"/>
+    <rect x="140" y="300" width="72" height="72" fill="#A48FD8" fill-opacity="0.32"/>
+    <rect x="224" y="300" width="72" height="72" fill="#A48FD8" fill-opacity="0.14"/>
+    <rect x="308" y="300" width="72" height="72" fill="#A48FD8" fill-opacity="0.5"/>
+    <rect x="56"  y="384" width="72" height="72" fill="#A48FD8" fill-opacity="0.32"/>
+    <rect x="140" y="384" width="72" height="72" fill="#A48FD8" fill-opacity="0.14"/>
+    <rect x="224" y="384" width="72" height="72" fill="#A48FD8" fill-opacity="0.5"/>
+    <rect x="308" y="384" width="72" height="72" fill="#A48FD8" fill-opacity="0.2"/>
+    <rect x="56"  y="468" width="72" height="72" fill="#A48FD8" fill-opacity="0.5"/>
+    <rect x="140" y="468" width="72" height="72" fill="#A48FD8" fill-opacity="0.2"/>
+    <rect x="224" y="468" width="72" height="72" fill="#A48FD8" fill-opacity="0.14"/>
+    <rect x="308" y="468" width="72" height="72" fill="#A48FD8" fill-opacity="0.32"/>
+  </g>
+  <!-- the one patch that gets submitted -->
+  <rect x="308" y="300" width="72" height="72" fill="none" stroke="#F47067" stroke-width="4"/>
+  <path d="M 330 336 L 342 348 L 366 320" fill="none" stroke="#F47067" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- label-free signal: barely above chance -->
+  <line x1="404" y1="520" x2="552" y2="520" stroke="#8F887A" stroke-opacity="0.5" stroke-width="2"/>
+  <line x1="478" y1="300" x2="478" y2="520" stroke="#D8D2C4" stroke-width="2" stroke-dasharray="6 8"/>
+  <text x="478" y="292" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2" fill="#D8D2C4">0.50</text>
+  <rect x="480" y="440" width="66" height="80" fill="#A48FD8" fill-opacity="0.55"/>
+  <text x="513" y="432" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#8F887A">AUROC</text>
+  <!-- type -->
+  <text x="56" y="88" font-family="ui-monospace, monospace" font-size="13" letter-spacing="4" fill="#8F887A">FIG. 07 — PATCH SELECTION</text>
+  <text x="56" y="182" font-family="ui-monospace, monospace" font-size="96" font-weight="bold" fill="#A48FD8">0.51–0.58</text>
+  <text x="56" y="216" font-family="ui-monospace, monospace" font-size="17" letter-spacing="3" fill="#D8D2C4">LABEL-FREE AUROC · 94,341 UNITS</text>
+  <text x="56" y="248" font-family="ui-monospace, monospace" font-size="13" fill="#8F887A">ORACLE PASS@K LEADS BY 4.82–15.75 POINTS</text>
+  <text x="568" y="568" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">ICC 0.646–0.864 · RESOLVE IS A PROPERTY OF THE ISSUE</text>
+</svg>

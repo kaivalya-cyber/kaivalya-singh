@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Sage poster: three difficulty bands shrinking under a risk line that the certified rule crosses">
+  <rect width="600" height="600" fill="#14120D"/>
+  <text x="628" y="252" text-anchor="end" font-family="ui-monospace, monospace" font-size="300" font-weight="bold" fill="none" stroke="#A9B665" stroke-opacity="0.22" stroke-width="2">09</text>
+  <!-- risk target -->
+  <line x1="40" y1="356" x2="560" y2="356" stroke="#D8B478" stroke-width="2" stroke-dasharray="6 8"/>
+  <text x="560" y="344" text-anchor="end" font-family="ui-monospace, monospace" font-size="15" letter-spacing="2" fill="#D8B478">α = 0.05</text>
+  <!-- easy band: was answered, low risk -->
+  <g>
+    <rect x="56"  y="380" width="96" height="120" fill="#A9B665" fill-opacity="0.55"/>
+    <rect x="56"  y="380" width="96" height="18" fill="#A9B665"/>
+    <text x="104" y="530" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">EASY</text>
+  </g>
+  <!-- mid band -->
+  <g>
+    <rect x="192" y="404" width="96" height="96" fill="#A9B665" fill-opacity="0.4"/>
+    <rect x="192" y="404" width="96" height="18" fill="#A9B665" fill-opacity="0.8"/>
+    <text x="240" y="530" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">MID</text>
+  </g>
+  <!-- hard band: mix shifts, risk climbs through the roof -->
+  <g>
+    <rect x="328" y="430" width="96" height="70" fill="#A9B665" fill-opacity="0.22"/>
+    <rect x="328" y="430" width="96" height="18" fill="#A9B665" fill-opacity="0.55"/>
+    <text x="376" y="530" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">HARD</text>
+    <rect x="440" y="200" width="96" height="300" fill="#F47067" fill-opacity="0.85"/>
+    <text x="488" y="192" text-anchor="middle" font-family="ui-monospace, monospace" font-size="19" font-weight="bold" fill="#F47067">40.6%</text>
+  </g>
+  <!-- the composition shift arrow -->
+  <path d="M 470 420 L 470 420" stroke="none"/>
+  <path d="M 104 560 C 240 566 372 552 488 520" fill="none" stroke="#8F887A" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="2 10"/>
+  <text x="296" y="584" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">TEST MIX → 85% HARD</text>
+  <!-- type -->
+  <text x="56" y="88" font-family="ui-monospace, monospace" font-size="13" letter-spacing="4" fill="#8F887A">FIG. 09 — ABSTENTION</text>
+  <text x="56" y="182" font-family="ui-monospace, monospace" font-size="100" font-weight="bold" fill="#A9B665">2.4%</text>
+  <text x="56" y="216" font-family="ui-monospace, monospace" font-size="17" letter-spacing="3" fill="#D8D2C4">RISK IN DISTRIBUTION · 80.8% COVERAGE</text>
+  <text x="56" y="248" font-family="ui-monospace, monospace" font-size="13" fill="#8F887A">SWARM: 40.6% RISK AT 24.4% COVERAGE · 0/200 PASS</text>
+  <text x="568" y="594" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">AGREEMENT AUC 0.769 · CERTIFICATE, NOT RANKER</text>
+</svg>

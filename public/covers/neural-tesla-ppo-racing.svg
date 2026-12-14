@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Coral poster: procedural racing loop with a car casting raycasts across the track">
+  <rect width="600" height="600" fill="#14120D"/>
+  <text x="628" y="252" text-anchor="end" font-family="ui-monospace, monospace" font-size="300" font-weight="bold" fill="none" stroke="#F47067" stroke-opacity="0.22" stroke-width="2">08</text>
+  <!-- outer and inner track walls of a procedural loop -->
+  <path d="M 96 404 C 96 300 190 236 300 244 C 420 252 512 318 504 412 C 496 508 380 560 268 542 C 156 524 96 500 96 404 Z" fill="none" stroke="#F47067" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 158 404 C 158 340 218 298 300 304 C 392 310 452 354 446 414 C 440 476 360 508 280 496 C 200 484 158 466 158 404 Z" fill="none" stroke="#6B3A34" stroke-width="4"/>
+  <!-- dashed centerline -->
+  <path d="M 127 404 C 127 320 204 267 300 274 C 406 282 482 336 475 413 C 468 492 370 534 274 519 C 178 504 127 476 127 404 Z" fill="none" stroke="#8F887A" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="8 12"/>
+  <!-- raycast fan from the car -->
+  <g stroke="#F47067" stroke-opacity="0.55" stroke-width="2">
+    <line x1="352" y1="322" x2="470" y2="300"/>
+    <line x1="352" y1="322" x2="492" y2="366"/>
+    <line x1="352" y1="322" x2="462" y2="446"/>
+    <line x1="352" y1="322" x2="386" y2="480"/>
+    <line x1="352" y1="322" x2="300" y2="292"/>
+  </g>
+  <!-- the car -->
+  <polygon points="352,306 384,322 352,338 344,322" fill="#F47067"/>
+  <!-- progress ticks around the lap -->
+  <g fill="#26221A">
+    <rect x="300" y="236" width="10" height="10"/>
+    <rect x="470" y="330" width="10" height="10"/>
+    <rect x="430" y="528" width="10" height="10"/>
+    <rect x="180" y="530" width="10" height="10"/>
+    <rect x="88" y="330" width="10" height="10"/>
+  </g>
+  <!-- type -->
+  <text x="56" y="88" font-family="ui-monospace, monospace" font-size="13" letter-spacing="4" fill="#8F887A">FIG. 08 — NEURAL TESLA</text>
+  <text x="56" y="182" font-family="ui-monospace, monospace" font-size="100" font-weight="bold" fill="#F47067">382.2</text>
+  <text x="56" y="216" font-family="ui-monospace, monospace" font-size="17" letter-spacing="3" fill="#D8D2C4">FINAL REWARD · NO CURRICULUM, SINGLE ENV</text>
+  <text x="56" y="248" font-family="ui-monospace, monospace" font-size="13" fill="#8F887A">3 SEEDS × 1000 EPISODES · 20-DIM OBSERVATION</text>
+  <text x="568" y="568" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">PPO · CONTINUOUS STEER + THROTTLE · CATMULL-ROM TRACKS</text>
+</svg>

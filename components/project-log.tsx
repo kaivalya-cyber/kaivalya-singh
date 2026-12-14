@@ -45,10 +45,37 @@ const COVERS: Record<string, { src: string; alt: string; result: string; hue: st
     result: "AUC 0.9412 · 1,762 matches",
     hue: "#A9B665",
   },
+  "vote-margin-early-exit": {
+    src: "/covers/vote-margin-early-exit.svg",
+    alt: "Candidate draws in a grid with the agreeing majority leaving through an early-exit gate",
+    result: "0.698 @ 191 s · −25% compute",
+    hue: "#D8B478",
+  },
+  "sampling-selection-gemma": {
+    src: "/covers/gemma-finetune.svg",
+    alt: "Mosaic of candidate patches with one selected and a near-chance label-free signal bar",
+    result: "AUROC 0.51–0.58 · 94,341 units",
+    hue: "#A48FD8",
+  },
+  "neural-tesla-ppo-racing": {
+    src: "/covers/neural-tesla-ppo-racing.svg",
+    alt: "Procedural racing loop with a car casting five raycasts across the track",
+    result: "382.2 reward · 3 seeds",
+    hue: "#F47067",
+  },
+  "agreement-based-abstention": {
+    src: "/covers/agreement-based-abstention.svg",
+    alt: "Three difficulty bands shrinking under a risk line that the certified rule crosses",
+    result: "2.4% → 40.6% risk · AUC 0.769",
+    hue: "#A9B665",
+  },
 };
 
 const featuredProjects = projects.filter((p) => p.flagship && COVERS[p.slug]);
 const logProjects = projects.filter((p) => !(p.flagship && COVERS[p.slug]));
+/** Papers hold a cover and a log entry: they run on after the older log. */
+const paperProjects = projects.filter((p) => p.paper);
+const allLogProjects = [...logProjects, ...paperProjects];
 
 const featuredSlides: CoverflowSlide[] = featuredProjects.map((p) => ({
   src: COVERS[p.slug].src,
@@ -186,7 +213,23 @@ function FeaturedWork() {
               source ↗
             </a>
           )}
+          {active.externalUrl && (
+            <a
+              href={active.externalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-text-muted transition-colors hover:text-text-primary"
+            >
+              alphaXiv ↗
+            </a>
+          )}
         </div>
+
+        {active.externalUrl && (
+          <p className="mt-3 font-mono text-[0.65rem] text-text-muted/70">
+            published on alphaXiv&rsquo;s AI Track
+          </p>
+        )}
       </div>
       </div>
     </div>
@@ -201,10 +244,10 @@ export function ProjectLog() {
   const filtered = useMemo(
     () =>
       query
-        ? logProjects.filter((p) =>
+        ? allLogProjects.filter((p) =>
             p.stack.some((s) => s.toLowerCase() === query.toLowerCase()),
           )
-        : logProjects,
+        : allLogProjects,
     [query],
   );
 
@@ -222,8 +265,8 @@ export function ProjectLog() {
               Separate pieces of work, each with a stable trace.
             </h2>
             <p className="mt-5 text-text-muted">
-              Five flagships front the section as covers; the full history runs
-              below, grouped by domain.
+              Flagships and papers front the section as covers; the full history
+              runs below, grouped by domain.
             </p>
           </div>
         </DiffReveal>
@@ -237,7 +280,7 @@ export function ProjectLog() {
         <div className="relative my-16" aria-hidden="true">
           <div className="border-t border-dashed border-border" />
           <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 bg-bg px-4 font-mono text-[0.65rem] uppercase tracking-wide text-text-muted">
-            full log — {logProjects.length} entries
+            full log — {allLogProjects.length} entries
           </span>
         </div>
 

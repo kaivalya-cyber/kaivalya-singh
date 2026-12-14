@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Sand poster: candidate draws in a grid, the agreeing majority passing through an early-exit gate">
+  <defs>
+    <marker id="vm-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M10 0 L0 5 L10 10 z" fill="#D8B478"/>
+    </marker>
+  </defs>
+  <rect width="600" height="600" fill="#14120D"/>
+  <text x="628" y="252" text-anchor="end" font-family="ui-monospace, monospace" font-size="300" font-weight="bold" fill="none" stroke="#D8B478" stroke-opacity="0.22" stroke-width="2">06</text>
+  <!-- candidate draws: six problems x nine draws -->
+  <g>
+    <rect x="56"  y="292" width="24" height="24" fill="#D8B478"/>
+    <rect x="88"  y="292" width="24" height="24" fill="#D8B478"/>
+    <rect x="120" y="292" width="24" height="24" fill="#D8B478"/>
+    <rect x="152" y="292" width="24" height="24" fill="#D8B478"/>
+    <rect x="184" y="292" width="24" height="24" fill="#D8B478"/>
+    <rect x="216" y="292" width="24" height="24" fill="#D8B478"/>
+    <rect x="248" y="292" width="24" height="24" fill="#D8B478" fill-opacity="0.45"/>
+    <rect x="280" y="292" width="24" height="24" fill="#26221A"/>
+    <rect x="312" y="292" width="24" height="24" fill="#26221A"/>
+
+    <rect x="56"  y="324" width="24" height="24" fill="#D8B478"/>
+    <rect x="88"  y="324" width="24" height="24" fill="#D8B478"/>
+    <rect x="120" y="324" width="24" height="24" fill="#D8B478"/>
+    <rect x="152" y="324" width="24" height="24" fill="#D8B478"/>
+    <rect x="184" y="324" width="24" height="24" fill="#D8B478" fill-opacity="0.7"/>
+    <rect x="216" y="324" width="24" height="24" fill="#26221A"/>
+    <rect x="248" y="324" width="24" height="24" fill="#26221A"/>
+    <rect x="280" y="324" width="24" height="24" fill="#26221A"/>
+    <rect x="312" y="324" width="24" height="24" fill="#26221A"/>
+
+    <rect x="56"  y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="88"  y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="120" y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="152" y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="184" y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="216" y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="248" y="356" width="24" height="24" fill="#D8B478"/>
+    <rect x="280" y="356" width="24" height="24" fill="#D8B478" fill-opacity="0.45"/>
+    <rect x="312" y="356" width="24" height="24" fill="#26221A"/>
+
+    <rect x="56"  y="388" width="24" height="24" fill="#D8B478"/>
+    <rect x="88"  y="388" width="24" height="24" fill="#D8B478" fill-opacity="0.7"/>
+    <rect x="120" y="388" width="24" height="24" fill="#D8B478"/>
+    <rect x="152" y="388" width="24" height="24" fill="#F47067" fill-opacity="0.8"/>
+    <rect x="184" y="388" width="24" height="24" fill="#26221A"/>
+    <rect x="216" y="388" width="24" height="24" fill="#26221A"/>
+    <rect x="248" y="388" width="24" height="24" fill="#26221A"/>
+    <rect x="280" y="388" width="24" height="24" fill="#26221A"/>
+    <rect x="312" y="388" width="24" height="24" fill="#26221A"/>
+
+    <rect x="56"  y="420" width="24" height="24" fill="#D8B478"/>
+    <rect x="88"  y="420" width="24" height="24" fill="#D8B478"/>
+    <rect x="120" y="420" width="24" height="24" fill="#D8B478"/>
+    <rect x="152" y="420" width="24" height="24" fill="#D8B478"/>
+    <rect x="184" y="420" width="24" height="24" fill="#D8B478"/>
+    <rect x="216" y="420" width="24" height="24" fill="#D8B478" fill-opacity="0.45"/>
+    <rect x="248" y="420" width="24" height="24" fill="#D8B478" fill-opacity="0.7"/>
+    <rect x="280" y="420" width="24" height="24" fill="#26221A"/>
+    <rect x="312" y="420" width="24" height="24" fill="#26221A"/>
+
+    <rect x="56"  y="452" width="24" height="24" fill="#D8B478"/>
+    <rect x="88"  y="452" width="24" height="24" fill="#D8B478"/>
+    <rect x="120" y="452" width="24" height="24" fill="#D8B478"/>
+    <rect x="152" y="452" width="24" height="24" fill="#D8B478" fill-opacity="0.7"/>
+    <rect x="184" y="452" width="24" height="24" fill="#D8B478" fill-opacity="0.45"/>
+    <rect x="216" y="452" width="24" height="24" fill="#D8B478"/>
+    <rect x="248" y="452" width="24" height="24" fill="#26221A"/>
+    <rect x="280" y="452" width="24" height="24" fill="#26221A"/>
+    <rect x="312" y="452" width="24" height="24" fill="#26221A"/>
+  </g>
+  <!-- early-exit gate: stop once the margin is met -->
+  <line x1="404" y1="268" x2="404" y2="500" stroke="#8F887A" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="2 10"/>
+  <line x1="404" y1="372" x2="356" y2="372" stroke="#D8B478" stroke-width="2"/>
+  <path d="M 364 372 L 500 372" fill="none" stroke="#D8B478" stroke-width="3.5" marker-end="url(#vm-arrow)"/>
+  <text x="404" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" letter-spacing="2" fill="#D8B478">m ≥ 2</text>
+  <rect x="516" y="352" width="40" height="40" fill="#D8B478"/>
+  <!-- type -->
+  <text x="56" y="88" font-family="ui-monospace, monospace" font-size="13" letter-spacing="4" fill="#8F887A">FIG. 06 — VOTE-MARGIN EXIT</text>
+  <text x="56" y="182" font-family="ui-monospace, monospace" font-size="100" font-weight="bold" fill="#D8B478">25%</text>
+  <text x="56" y="216" font-family="ui-monospace, monospace" font-size="17" letter-spacing="3" fill="#D8D2C4">LESS COMPUTE THAN MAJORITY@8</text>
+  <text x="56" y="248" font-family="ui-monospace, monospace" font-size="13" fill="#8F887A">0.698 ACCURACY @ 191 s · 85% CERTIFIED COVERAGE</text>
+  <text x="568" y="568" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#8F887A">LEARNED VERIFIER DOMINATED · 1.9× WALL-CLOCK COST</text>
+</svg>

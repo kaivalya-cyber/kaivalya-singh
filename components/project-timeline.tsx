@@ -21,6 +21,7 @@ const DOMAIN_HUES: Record<ProjectDomain, string> = {
   cv: "#F47067",
   systems: "#A9B665",
   web: "#D8B478",
+  llm: "#9DB4C0",
 };
 
 /** SSR-safe layout effect (same shim the coverflow uses). */
@@ -165,6 +166,22 @@ function TimelineEntry({
               </span>
             ))}
           </div>
+
+          {project.externalUrl && (
+            <p className="mt-3 font-mono text-[0.65rem]">
+              <a
+                href={project.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-text-muted transition-colors hover:text-accent-link"
+              >
+                alphaXiv ↗
+              </a>{" "}
+              <span className="text-text-muted/70">
+                published on alphaXiv&rsquo;s AI Track
+              </span>
+            </p>
+          )}
         </article>
       </div>
     </div>

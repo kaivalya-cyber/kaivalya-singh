@@ -4,7 +4,8 @@ export type ProjectDomain =
   | "marl"
   | "cv"
   | "systems"
-  | "web";
+  | "web"
+  | "llm";
 
 export interface ProjectMetric {
   label: string;
@@ -25,6 +26,8 @@ export interface Project {
   githubUrl?: string;
   externalUrl?: string;
   flagship: boolean;
+  /** Research papers also get a timeline entry below the older log. */
+  paper?: boolean;
 }
 
 /**
@@ -45,7 +48,7 @@ export const projects: Project[] = [
       { label: "Classifier Accuracy", value: 94.2, suffix: "%" },
       { label: "Overhead", value: 3.8, suffix: "%" },
     ],
-    githubUrl: "https://github.com/kaivalya-cyber/variational-qec-decoder",
+    githubUrl: "https://github.com/kaivalya-cyber/adaptive-variational-qec-decoder",
     flagship: true,
   },
   {
@@ -76,7 +79,7 @@ export const projects: Project[] = [
         suffix: "×",
       },
     ],
-    githubUrl: "https://github.com/kaivalya-cyber/reward-shaping-paper",
+    githubUrl: "https://github.com/kaivalya-cyber/reward-shaping-nonlinear-dynamics",
     flagship: true,
   },
   {
@@ -253,6 +256,76 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/kaivalya-cyber/vantage-point-learning",
     flagship: false,
   },
+  // ── Papers (cover in the carousel + entry in the log) ──────────────────────
+  {
+    slug: "vote-margin-early-exit",
+    title: "Vote-Margin Early Exit",
+    domain: "llm",
+    summary:
+      "Vote-Margin Early Exit Dominates Learned Verifiers for Instance-Adaptive Test-Time Compute — the vote margin, not a learned verifier, allocates test-time compute: 0.698 accuracy at 191 s, matching fixed majority@8 with 25% less compute.",
+    stack: ["Qwen2.5-3B", "vLLM", "Learn-then-Test", "GSM8K", "MATH"],
+    metrics: [
+      { label: "Accuracy at 191 s", value: 0.698 },
+      { label: "Compute saved vs majority@8", value: 25, suffix: "%" },
+      { label: "Certified test coverage", value: 85, suffix: "%" },
+      { label: "Verifier as selector", value: 0.651, context: "vs 0.712 majority" },
+    ],
+    githubUrl: "https://github.com/kaivalya-cyber/vote-margin-early-exit",
+    flagship: true,
+    paper: true,
+  },
+  {
+    slug: "sampling-selection-gemma",
+    title: "Sampling More Only Helps If You Can Select",
+    domain: "llm",
+    summary:
+      "Audit of patch selection for software-engineering agents over 94,341 issue-by-configuration units: resolve is mostly a property of the issue (ICC 0.646–0.864) and label-free signals stay near chance (AUROC 0.51–0.58).",
+    stack: ["Gemma 4 26B judge", "SWE-rebench", "scikit-learn", "Parquet"],
+    metrics: [
+      { label: "Issue-by-config units", value: 94341 },
+      { label: "Resolve ICC", value: 0.864, context: "0.646–0.864" },
+      { label: "Best label-free AUROC", value: 0.58 },
+      { label: "Oracle leads selected by", value: 15.75, suffix: " pp" },
+    ],
+    githubUrl: "https://github.com/kaivalya-cyber/gemma-finetune",
+    flagship: true,
+    paper: true,
+  },
+  {
+    slug: "neural-tesla-ppo-racing",
+    title: "Neural Tesla — PPO 2D Racing",
+    domain: "rl",
+    summary:
+      "Neural Tesla: PPO-Based Continuous Control for Procedural 2D Racing — a from-scratch simulator with Catmull-Rom tracks, 16 raycasts plus 4 kinematic terms, and a curriculum, scored across three seeds per ablation.",
+    stack: ["PyTorch", "PPO", "Pygame", "Catmull-Rom", "Multiprocessing"],
+    metrics: [
+      { label: "Final reward · no curriculum", value: 382.2, context: "single env" },
+      { label: "Final reward · curriculum", value: 162.2, context: "vectorized" },
+      { label: "Observation dims", value: 20 },
+    ],
+    githubUrl: "https://github.com/kaivalya-cyber/neural-tesla-ppo-racing",
+    flagship: true,
+    paper: true,
+  },
+  {
+    slug: "agreement-based-abstention",
+    title: "Agreement-Based Abstention",
+    domain: "llm",
+    summary:
+      "Agreement-Based Abstention Under Difficulty Shift: A Measured Certificate Failure and a Band-Conditional Diagnosis — the agreement certificate holds in distribution at 2.4% risk, then breaks to 40.6% risk under an 85% hard test mix.",
+    stack: ["Qwen2.5-3B", "Phi-3.8B", "Clopper–Pearson", "Pre-registration"],
+    metrics: [
+      { label: "Risk in distribution", value: 2.4, suffix: "%", context: "80.8% coverage" },
+      { label: "Risk under 85% hard mix", value: 40.6, suffix: "%" },
+      { label: "Within-band agreement AUC", value: 0.769 },
+    ],
+    githubUrl: "https://github.com/kaivalya-cyber/agreement-based-abstention",
+    externalUrl:
+      "https://www.alphaxiv.org/abs/2612.agreement-abstention-difficulty-shift",
+    flagship: true,
+    paper: true,
+  },
+
   {
     slug: "fractal-dynamics-simulator",
     title: "Fractal Dynamics Simulator",
@@ -272,6 +345,7 @@ export const domainLabels: Record<ProjectDomain, string> = {
   cv: "CV",
   systems: "Systems",
   web: "Web",
+  llm: "LLM",
 };
 
 /** Projects grouped by domain (recommended in Design Doc §3) */
@@ -282,6 +356,7 @@ export const projectsByDomain: ProjectDomain[] = [
   "cv",
   "systems",
   "web",
+  "llm",
 ];
 
 export function getProjectsByDomain(domain: ProjectDomain): Project[] {
