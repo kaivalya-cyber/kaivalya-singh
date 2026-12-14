@@ -14,6 +14,7 @@ export const site = {
   links: {
     github: "https://github.com/kaivalya-cyber",
     linkedin: "https://linkedin.com/in/kaivalya-singh-732190374",
+    scholar: "https://scholar.google.com/citations?user=BW3jJB0AAAAJ",
     email: "mailto:singh.kaivalya@gmail.com",
   },
   /** Phone omitted — PRD flags as owner discretion */

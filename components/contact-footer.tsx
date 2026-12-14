@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, MapPin } from "lucide-react";
+import { GraduationCap, Mail, MapPin } from "lucide-react";
 import { site } from "@/content/site";
 import { DiffReveal } from "@/components/diff-reveal";
 
@@ -71,6 +71,15 @@ export function ContactFooter() {
             >
               <LinkedinIcon className="h-4 w-4" aria-hidden />
               LinkedIn
+            </a>
+            <a
+              href={site.links.scholar}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 py-2 text-accent-link hover:underline min-h-[44px]"
+            >
+              <GraduationCap className="h-4 w-4" aria-hidden />
+              Google Scholar
             </a>
             <a
               href={site.links.email}
