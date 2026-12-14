@@ -1,6 +1,6 @@
 {
   "user": "kaivalya-cyber",
-  "fetchedAt": "2026-12-13T00:55:19.751Z",
+  "fetchedAt": "2026-12-14T00:34:31.932Z",
   "calendar": {
     "days": [
       {
@@ -525,6 +525,11 @@
       },
       {
         "date": "2026-12-07",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-14",
         "level": 0,
         "count": 0
       },
