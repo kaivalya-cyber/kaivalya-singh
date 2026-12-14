@@ -14,9 +14,23 @@ export async function generateMetadata({ params }: ProjectPageProps) {
   const { slug } = await params;
   const project = projects.find((p) => p.slug === slug && p.flagship);
   if (!project) return {};
+  // Set the share tags per page, otherwise link previews fall back to the
+  // site-wide tags from the root layout.
+  const shareTitle = `${project.title} — Kaivalya Singh`;
   return {
     title: project.title,
     description: project.summary,
+    openGraph: {
+      title: shareTitle,
+      description: project.summary,
+      url: `/projects/${project.slug}`,
+      siteName: "Kaivalya Singh",
+    },
+    twitter: {
+      card: "summary",
+      title: shareTitle,
+      description: project.summary,
+    },
   };
 }
 
