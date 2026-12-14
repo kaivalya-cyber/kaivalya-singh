@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: ProjectPageProps) {
   const project = projects.find((p) => p.slug === slug && p.flagship);
   if (!project) return {};
   return {
-    title: `${project.title} — Kaivalya Singh`,
+    title: project.title,
     description: project.summary,
   };
 }
