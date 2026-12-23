@@ -182,6 +182,19 @@ function TimelineEntry({
               </span>
             </p>
           )}
+
+          {project.doi && (
+            <p className="mt-1 font-mono text-[0.65rem]">
+              <a
+                href={`https://doi.org/${project.doi}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-text-muted transition-colors hover:text-accent-link"
+              >
+                DOI {project.doi} ↗
+              </a>
+            </p>
+          )}
         </article>
       </div>
     </div>

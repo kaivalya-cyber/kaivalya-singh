@@ -124,6 +124,17 @@ export function ProjectPageContent({
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden />
               </a>
             )}
+            {project.doi && (
+              <a
+                href={`https://doi.org/${project.doi}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded border border-border bg-bg-raised px-4 py-3 font-mono text-sm text-accent-link transition-colors hover:border-accent-link hover:bg-bg-raised/80 min-h-[44px]"
+              >
+                DOI {project.doi}
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+              </a>
+            )}
           </animated.div>
         </header>
 

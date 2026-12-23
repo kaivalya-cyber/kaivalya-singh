@@ -223,6 +223,16 @@ function FeaturedWork() {
               alphaXiv ↗
             </a>
           )}
+          {active.doi && (
+            <a
+              href={`https://doi.org/${active.doi}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-text-muted transition-colors hover:text-text-primary"
+            >
+              DOI {active.doi} ↗
+            </a>
+          )}
         </div>
 
         {active.externalUrl && (

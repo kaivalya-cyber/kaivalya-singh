@@ -25,6 +25,8 @@ export interface Project {
   metrics?: ProjectMetric[];
   githubUrl?: string;
   externalUrl?: string;
+  /** DOI without the resolver prefix, e.g. "10.83249/ht9v-7x32". */
+  doi?: string;
   flagship: boolean;
   /** Research papers also get a timeline entry below the older log. */
   paper?: boolean;
@@ -322,6 +324,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/kaivalya-cyber/agreement-based-abstention",
     externalUrl:
       "https://www.alphaxiv.org/abs/2612.agreement-abstention-difficulty-shift",
+    doi: "10.83249/ht9v-7x32",
     flagship: true,
     paper: true,
   },
