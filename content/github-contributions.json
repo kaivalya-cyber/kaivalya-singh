@@ -1,6 +1,6 @@
 {
   "user": "kaivalya-cyber",
-  "fetchedAt": "2026-12-23T16:19:25.931Z",
+  "fetchedAt": "2026-12-24T16:09:48.182Z",
   "calendar": {
     "days": [
       {
@@ -1060,8 +1060,8 @@
       },
       {
         "date": "2026-12-23",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 3
       },
       {
         "date": "2025-12-25",
@@ -1320,6 +1320,11 @@
       },
       {
         "date": "2026-12-17",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-24",
         "level": 0,
         "count": 0
       },
@@ -1844,8 +1849,8 @@
         "count": 0
       }
     ],
-    "total": 999,
-    "activeDays": 138,
+    "total": 1002,
+    "activeDays": 139,
     "bestDay": {
       "date": "2026-06-22",
       "count": 67
