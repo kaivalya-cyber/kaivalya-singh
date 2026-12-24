@@ -7,6 +7,7 @@ import { site } from "@/content/site";
 import { useScrollProgress } from "@/lib/use-scroll-progress";
 import { usePrefersReducedMotion } from "@/lib/motion-preferences";
 import { HeroAmbient } from "@/components/hero-ambient";
+import { HeroLiquidReveal } from "@/components/hero-liquid-reveal";
 import { AsciiArt } from "@/components/ui/asthetic";
 import { PendulumCreature } from "@/components/pendulum-creature";
 
@@ -72,6 +73,9 @@ export function Hero() {
       >
         <HeroAmbient />
       </animated.div>
+
+      {/* Layer 3 — liquid cursor reveal portrait */}
+      <HeroLiquidReveal />
 
       <div ref={scrollRef} className="hero-copy relative mx-auto max-w-4xl">
         {/* Terminal status line */}
